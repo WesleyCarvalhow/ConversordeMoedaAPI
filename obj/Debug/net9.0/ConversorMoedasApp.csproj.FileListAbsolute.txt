@@ -1,0 +1,17 @@
+C:\CoversorMoedas\ConversorMoedas\ConversorMoedasApp\bin\Debug\net9.0\ConversorMoedasApp.exe
+C:\CoversorMoedas\ConversorMoedas\ConversorMoedasApp\bin\Debug\net9.0\ConversorMoedasApp.deps.json
+C:\CoversorMoedas\ConversorMoedas\ConversorMoedasApp\bin\Debug\net9.0\ConversorMoedasApp.runtimeconfig.json
+C:\CoversorMoedas\ConversorMoedas\ConversorMoedasApp\bin\Debug\net9.0\ConversorMoedasApp.dll
+C:\CoversorMoedas\ConversorMoedas\ConversorMoedasApp\bin\Debug\net9.0\ConversorMoedasApp.pdb
+C:\CoversorMoedas\ConversorMoedas\ConversorMoedasApp\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\CoversorMoedas\ConversorMoedas\ConversorMoedasApp\obj\Debug\net9.0\ConversorMoedasApp.csproj.AssemblyReference.cache
+C:\CoversorMoedas\ConversorMoedas\ConversorMoedasApp\obj\Debug\net9.0\ConversorMoedasApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\CoversorMoedas\ConversorMoedas\ConversorMoedasApp\obj\Debug\net9.0\ConversorMoedasApp.AssemblyInfoInputs.cache
+C:\CoversorMoedas\ConversorMoedas\ConversorMoedasApp\obj\Debug\net9.0\ConversorMoedasApp.AssemblyInfo.cs
+C:\CoversorMoedas\ConversorMoedas\ConversorMoedasApp\obj\Debug\net9.0\ConversorMoedasApp.csproj.CoreCompileInputs.cache
+C:\CoversorMoedas\ConversorMoedas\ConversorMoedasApp\obj\Debug\net9.0\Converso.361CCF94.Up2Date
+C:\CoversorMoedas\ConversorMoedas\ConversorMoedasApp\obj\Debug\net9.0\ConversorMoedasApp.dll
+C:\CoversorMoedas\ConversorMoedas\ConversorMoedasApp\obj\Debug\net9.0\refint\ConversorMoedasApp.dll
+C:\CoversorMoedas\ConversorMoedas\ConversorMoedasApp\obj\Debug\net9.0\ConversorMoedasApp.pdb
+C:\CoversorMoedas\ConversorMoedas\ConversorMoedasApp\obj\Debug\net9.0\ConversorMoedasApp.genruntimeconfig.cache
+C:\CoversorMoedas\ConversorMoedas\ConversorMoedasApp\obj\Debug\net9.0\ref\ConversorMoedasApp.dll
